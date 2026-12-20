@@ -169,9 +169,9 @@ require_once __DIR__ . '/includes/header.php';
 
                     </p>
 
-                    <span class="badge bg-secondary">
-                        Coming Soon
-                    </span>
+                    <a href="inventory.php" class="btn btn-primary btn-sm">
+                        View Inventory
+                    </a>
 
                 </div>
 
@@ -199,9 +199,9 @@ require_once __DIR__ . '/includes/header.php';
 
                     </p>
 
-                    <span class="badge bg-secondary">
-                        Coming Soon
-                    </span>
+                    <a href="add_item.php" class="btn btn-primary btn-sm">
+                        Add New Item
+                    </a>
 
                 </div>
 

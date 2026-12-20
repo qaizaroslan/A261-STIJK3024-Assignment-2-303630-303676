@@ -54,6 +54,10 @@ $authPath = is_dir($projectRoot . '/auth')
 
 $homeUrl = $appBaseUrl . '/index.php';
 
+$inventoryUrl = $appBaseUrl . '/inventory.php';
+
+$addItemUrl = $appBaseUrl . '/add_item.php';
+
 $loginUrl = $appBaseUrl . $authPath . '/login.php';
 
 $registerUrl = $appBaseUrl . $authPath . '/register.php';
@@ -216,6 +220,34 @@ $userName = htmlspecialchars(
 
 
                 <?php if ($isLoggedIn): ?>
+
+                    <!-- Inventory Link -->
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link <?= in_array($currentPage, ['inventory.php', 'edit_item.php', 'delete_item.php'], true) ? 'active' : '' ?>"
+                            href="<?= htmlspecialchars($inventoryUrl, ENT_QUOTES, 'UTF-8') ?>"
+                            <?= in_array($currentPage, ['inventory.php', 'edit_item.php', 'delete_item.php'], true) ? 'aria-current="page"' : '' ?>
+                        >
+                            Inventory
+                        </a>
+
+                    </li>
+
+
+                    <!-- Add Item Link -->
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link <?= $currentPage === 'add_item.php' ? 'active' : '' ?>"
+                            href="<?= htmlspecialchars($addItemUrl, ENT_QUOTES, 'UTF-8') ?>"
+                            <?= $currentPage === 'add_item.php' ? 'aria-current="page"' : '' ?>
+                        >
+                            Add Item
+                        </a>
+
+                    </li>
+
 
                     <!-- Logout Link -->
                     <li class="nav-item">
