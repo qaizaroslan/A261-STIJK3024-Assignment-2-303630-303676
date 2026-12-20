@@ -20,15 +20,7 @@
 
     <div class="container text-center py-3">
 
-        <p class="mb-0">
-
-            &copy; <?= date('Y') ?> ThreadLine Studio
-
-            <span class="mx-1">|</span>
-
-            STIJK3024 Assignment 2
-
-        </p>
+        <p class="mb-0">&copy; <?= date('Y') ?> ThreadLine Studio <span class="footer-divider">&mdash;</span> Qaizatu 303676 & Aina 303630</p>
 
     </div>
 

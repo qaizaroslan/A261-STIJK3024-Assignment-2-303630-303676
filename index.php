@@ -83,11 +83,10 @@ require_once __DIR__ . '/includes/header.php';
 
         <div class="card-body p-4">
 
-            <h4 class="mb-3">
-
-                Hello, <?= $fullName ?>!
-
-            </h4>
+            <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mb-3">
+                <h4 class="mb-0">Hello, <?= $fullName ?>!</h4>
+                <span class="auth-status-pill"><span class="auth-status-dot" aria-hidden="true"></span>Authenticated</span>
+            </div>
 
             <p class="text-muted">
 
@@ -102,11 +101,11 @@ require_once __DIR__ . '/includes/header.php';
 
             <hr>
 
-            <div class="row">
+            <div class="row account-summary">
 
                 <!-- USER ID -->
 
-                <div class="col-md-6 mb-3">
+                <div class="col-md-6 mb-3 mb-md-0">
 
                     <p class="text-muted mb-1">
                         User ID
@@ -125,25 +124,17 @@ require_once __DIR__ . '/includes/header.php';
 
                 <!-- USER EMAIL -->
 
-                <div class="col-md-6 mb-3">
+                <div class="col-md-6">
 
                     <p class="text-muted mb-1">
                         Email Address
                     </p>
 
-                    <h6>
+                    <h6 class="mb-0">
                         <?= $email ?>
                     </h6>
 
                 </div>
-
-            </div>
-
-            <div class="alert alert-success mb-0" role="alert">
-
-                <strong>Account Status:</strong>
-
-                Authenticated successfully.
 
             </div>
 
@@ -248,22 +239,6 @@ require_once __DIR__ . '/includes/header.php';
 
         </div>
 
-
-    </div>
-
-
-    <!-- ========================================
-         LOGOUT BUTTON
-    ========================================= -->
-
-    <div class="mt-4 mb-4">
-
-        <a
-            href="auth/logout.php"
-            class="btn btn-outline-danger"
-        >
-            Logout
-        </a>
 
     </div>
 
